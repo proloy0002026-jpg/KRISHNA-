@@ -1,0 +1,6 @@
+{
+  "name": "Hare Krishna",
+  "description": "Mobile shop management, fast billing, day-end summary, supplier ledger, and GST report for Hare Krishna Communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
